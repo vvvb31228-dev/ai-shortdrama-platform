@@ -1,0 +1,13 @@
+﻿{
+  "name": "ai-shortdrama-platform",
+  "version": "1.0.0",
+  "private": true,
+  "description": "AI短剧漫剧全流程生成平台 - 支持PC、Android/iOS、H5三端互通",
+  "scripts": {
+    "dev:backend": "cd backend && python -m uvicorn api:app --reload --port 8080",
+    "dev:web": "cd apps/web && npm run dev",
+    "dev:desktop": "cd apps/desktop && npm run dev",
+    "dev:mobile": "cd apps/mobile && npm run dev",
+    "start": "cd backend && python -m uvicorn api:app --host 0.0.0.0 --port 8080"
+  }
+}
